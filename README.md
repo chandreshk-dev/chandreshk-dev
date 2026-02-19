@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Chandresh Kumar 👋
 
-<!--
-**chandreshk-dev/chandreshk-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Final Year B.Tech (Artificial Intelligence) Student  
+💻 Full Stack Developer (Node.js Focused)  
+🔍 Currently seeking entry-level SDE opportunities  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- **Frontend:** Next.js, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, MongoDB Atlas
+- **Other:** REST APIs, Authentication, Git
+
+---
+
+## 📌 Current Focus
+- Building scalable backend systems
+- Improving Data Structures & Algorithms
+- Developing real-world full-stack applications
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/chandreshkumar-dev
